@@ -1,4 +1,4 @@
-# OAZ2–MYCN Independent 3-Cohort Neuroblastoma Analysis (Clean Review Code)
+# Code_for_public_neuroblastoma_data_analysis
 
 Minimal, review-ready R analysis codebase covering three non-overlapping neuroblastoma cohorts (**SEQC** `GSE62564`, *n* = 498; **TARGET** `nbl_target_2018_pub`, *n* = 249; **Versteeg** `GSE16476` + `GPL570`, *n* = 88). All relative paths are centralized in `scripts/config.R`.
 
@@ -37,13 +37,3 @@ Minimal, review-ready R analysis codebase covering three non-overlapping neurobl
    Rscript scripts/run_all.R --download
    ```
    *(If `data_clean/` CSVs are already prepared, statistical tables and vector figures can be regenerated directly with scripts `03` through `06`.)*
-
----
-
-## 日本語概要（レビュー向け簡素化コード一式）
-
-共著者・査読者向けに、作業環境固有の設定やレガシー比較分岐を取り除き、全スクリプトの相対パスを [`scripts/config.R`](scripts/config.R) に集約したクリーンな共有用コードフォルダです。
-
-- **パスの統一**：各解析スクリプト（`00`〜`06`）冒頭は `source("scripts/config.R")` の 1 行のみで `RAW_DIR` / `RES_DIR` / `CLEAN_DIR` / `TAB_DIR` / `FIG_DIR` を参照します。
-- **再現実行**：リポジトリ直下から `Rscript scripts/run_all.R --download` でデータ取得から図表出力（`Table S1a–S1f` Excel および純ベクター PDF 図 5 点）まで一括実行できます。
-# Code_for_public_neuroblastoma_data_analysis
