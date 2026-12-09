@@ -1,0 +1,67 @@
+MIT License
+
+Copyright (c) 2026 OAZ2-MYCN Neuroblastoma Reanalysis Contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+================================================================================
+THIRD-PARTY DATA ATTRIBUTION AND LICENSING NOTICE
+================================================================================
+
+The MIT License above applies SOLELY to the analysis scripts, documentation, and
+derivative summary code in this repository. It does NOT override or supersede
+the licenses, terms of use, or attribution requirements of third-party primary
+datasets and gene signatures referenced or processed by this pipeline. Neither raw
+patient-level expression matrices nor patient-level clinical datasets are
+redistributed in this repository (excluded via `.gitignore`). Users must obtain
+primary data directly from the respective official repositories and comply with
+their terms:
+
+1. TARGET Neuroblastoma Cohort (`nbl_target_2018_pub`)
+   - Primary Source: Therapeutically Applicable Research to Generate Effective
+     Treatments (TARGET) initiative, National Cancer Institute (NCI),
+     dbGaP accession `phs000218` (Pugh et al., Nature Genetics 2013).
+   - Distribution Portal: cBioPortal for Cancer Genomics (`nbl_target_2018_pub`,
+     Cerami et al., Cancer Discovery 2012; Gao et al., Science Signaling 2013).
+   - License: Open Data Commons Open Database License (ODC ODbL) v1.0
+     (https://opendatacommons.org/licenses/odbl/1-0/). Any downstream public
+     redistribution or adaptation of TARGET/cBioPortal database contents is
+     subject to ODbL 1.0 share-alike and attribution obligations.
+
+2. NCBI Gene Expression Omnibus (GEO) Datasets (`GSE62564`, `GSE16476`, `GPL570`)
+   - SEQC Neuroblastoma RNA-Seq Cohort: NCBI GEO `GSE62564`
+     (Zhang et al., Genome Biology 2015; Su et al., Nature Biotechnology 2014).
+   - Versteeg Neuroblastoma Microarray Cohort: NCBI GEO `GSE16476` and platform
+     annotation `GPL570` (Molenaar et al., Nature 2012).
+   - Terms: Publicly accessible via NCBI GEO in accordance with NIH/NCBI data
+     access and citation policies.
+
+3. R2 Genomics Analysis and Visualization Platform (Versteeg Clinical Survival)
+   - Source: R2: Genomics Analysis and Visualization Platform
+     (https://r2.amc.nl), Academic Medical Center (AMC), Amsterdam.
+   - Terms: Versteeg (`GSE16476`) clinical survival annotations are obtained from
+     R2 by individual users (configured locally via `VERSTEEG_CLINICAL_CSV` in
+     `.env`) and are NOT redistributed in this repository.
+
+4. MYCN-157 Transcriptional Signature
+   - Source: Valentijn et al., "Functional MYCN signature predicts outcome of
+     neuroblastoma irrespective of MYCN amplification," PNAS 2012;109(47):19190-19195.
+   - The public 157-gene list, shMYCN knockdown weights, and HGNC/Entrez alias
+     lookup tables in `resources/` are derived from the published Valentijn et al.
+     (2012) supplementary gene signature and public HGNC/NCBI Gene annotations.
