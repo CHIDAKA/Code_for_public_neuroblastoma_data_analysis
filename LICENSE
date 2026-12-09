@@ -62,6 +62,3 @@ their terms:
 4. MYCN-157 Transcriptional Signature
    - Source: Valentijn et al., "Functional MYCN signature predicts outcome of
      neuroblastoma irrespective of MYCN amplification," PNAS 2012;109(47):19190-19195.
-   - The public 157-gene list, shMYCN knockdown weights, and HGNC/Entrez alias
-     lookup tables in `resources/` are derived from the published Valentijn et al.
-     (2012) supplementary gene signature and public HGNC/NCBI Gene annotations.
