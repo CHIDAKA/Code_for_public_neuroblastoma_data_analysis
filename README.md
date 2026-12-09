@@ -1,6 +1,6 @@
 # Code_for_public_neuroblastoma_data_analysis
 
-Minimal, review-ready R analysis codebase covering three non-overlapping neuroblastoma cohorts (**SEQC** `GSE62564`, *n* = 498; **TARGET** `nbl_target_2018_pub`, *n* = 249; **Versteeg** `GSE16476` + `GPL570`, *n* = 88). All relative paths are centralized in `scripts/config.R`.
+Minimal, review-ready R analysis codebase covering three non-overlapping neuroblastoma cohorts (**SEQC** `GSE62564`, *n* = 498; **TARGET** `nbl_target_2018_pub`, *n* = 249; **Versteeg** `GSE16476` + `GPL570`, *n* = 88). 
 
 ## Directory Structure
 
@@ -9,10 +9,6 @@ Minimal, review-ready R analysis codebase covering three non-overlapping neurobl
 ├── .gitignore
 ├── LICENSE
 ├── README.md
-├── resources/
-│   ├── MYCN157_genes_with_weights.csv      # 157-gene MYCN transcriptional signature (Valentijn et al., 2012)
-│   ├── MYCN157_alias_table.csv             # Official HGNC aliases and Entrez IDs
-│   └── MYCN157_unified_id_mapping.csv      # Unified Entrez ID crosswalk across SEQC, TARGET, Versteeg
 └── scripts/
     ├── config.R                            # Centralized relative directory & metadata paths
     ├── 00_download_data.R                  # Download public datasets from NCBI GEO & cBioPortal DataHub
@@ -24,16 +20,3 @@ Minimal, review-ready R analysis codebase covering three non-overlapping neurobl
     ├── 06_generate_submission_figures.R    # Export clean publication-grade vector PDF figures
     └── run_all.R                           # Sequential end-to-end runner
 ```
-
-## Quick Start
-
-1. **Install required CRAN packages (tested with R 4.5.3):**
-   `data.table`, `dplyr`, `tidyr`, `stringr`, `survival`, `ppcor`, `ggplot2`, `patchwork`, `ggsurvfit`, `scales`, `openxlsx`
-2. **Place optional external clinical CSVs in `raw/`** (or override paths via `SEQC_CLINICAL_CSV` / `VERSTEEG_CLINICAL_CSV`):
-   - `raw/SEQC_clinical.csv` (patient-level MNA & INSS stage from `GSE49710`; expected columns: `SEQC_ID`, `MYCN_status`, `INSS_stage`, `Stage4`)
-   - `raw/Versteeg_clinical.csv` (patient-level survival/clinical export from the R2 Genomics Platform; expected columns: `sample_id`, `OS_days`, `all_cause_death_derived`, `OS_event_R2_NTI`, `mycn_amp`, `age_year`, `agegroup`, `INSS`)
-3. **Run the full pipeline from the repository root:**
-   ```bash
-   Rscript scripts/run_all.R --download
-   ```
-   *(If `data_clean/` CSVs are already prepared, statistical tables and vector figures can be regenerated directly with scripts `03` through `06`.)*
